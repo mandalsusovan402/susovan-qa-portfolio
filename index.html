@@ -39,6 +39,7 @@ h2{font-size:clamp(30px,4vw,44px);margin:8px 0 22px}h3{margin:0 0 9px;font-size:
 .reveal{opacity:0;transform:translateY(28px);transition:.7s}.reveal.in{opacity:1;transform:none}
 footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 @media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:42px}.stats{grid-template-columns:repeat(2,1fr)}.nav a{display:none}.badge{left:12px}}
+h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.5px}.card{transition:transform .35s,box-shadow .35s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(56,189,248,.25)}.muted{color:#d7e3f8;line-height:1.65}.kicker{color:#7dd3fc;font-weight:900;letter-spacing:2px}
 </style></head><body><div class="bg"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <nav><div class="nav"><div class="logo">Susovan <span>Mandal</span></div><div>
 <a href="#work">What I Test</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
@@ -62,74 +63,36 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 <div class="card stat"><b><span class="count" data-n="50">0</span>%</b><span>Test execution efficiency ↑</span></div>
 </div>
 
-<section id="work" class="reveal"><div class="kicker">Expertise</div><h2>What I test</h2><div class="grid">
-<div class="card"><div class="icon">🛒</div><h3>Manual &amp; E-commerce QA</h3><p class="muted">Browsing, search, PLP/PDP, cart, checkout, payments, orders, shipment, returns and refunds — positive, negative and edge cases.</p></div>
-<div class="card"><div class="icon">🤖</div><h3>AI Testing</h3><p class="muted">Prompt engineering, LLM/RAG evaluation, hallucination and grounding checks, golden datasets and zero-critical release gates.</p></div>
-<div class="card"><div class="icon">🎭</div><h3>Automation &amp; API</h3><p class="muted">Playwright with JavaScript/TypeScript, Selenium with Java, Postman and REST Assured, CI/CD quality gates and reporting.</p></div>
-<div class="card"><div class="icon">🏪</div><h3>POS &amp; ERP</h3><p class="muted">Offline store journeys, returns/refunds/exchanges, store credit, physical gift cards, void orders, Braze, SMTP and AWS S3 CSV imports.</p></div>
-<div class="card"><div class="icon">🧩</div><h3>Magento &amp; Platforms</h3><p class="muted">Magento backend/admin, catalog and cart price rules, Shopify, AEM, SEO/metadata, UI/Figma and responsive validation.</p></div>
-<div class="card"><div class="icon">👥</div><h3>QA Leadership</h3><p class="muted">Test strategy, RTM, defect triage, release sign-off, client calls, mentoring, team management and go-live support.</p></div>
-</div></section>
-
 <section class="reveal"><div class="kicker">END TO END</div><h2>Customer journey I protect</h2>
 <div class="journey"><span class="step">🔐 Login</span><span class="arrow">→</span><span class="step">👤 Sign In</span><span class="arrow">→</span><span class="step">🌐 Social Login</span><span class="arrow">→</span><span class="step">🗂️ PLP</span><span class="arrow">→</span><span class="step">🔎 SLP</span><span class="arrow">→</span><span class="step">👗 PDP</span><span class="arrow">→</span><span class="step">🧺 Mini Cart</span><span class="arrow">→</span><span class="step">🛒 Cart</span><span class="arrow">→</span><span class="step">💳 Checkout</span><span class="arrow">→</span><span class="step">✅ Order Confirmation</span></div>
 <p class="muted">Including guest checkout, failed payments, tax, shipping, inventory, confirmation email and backend order status.</p></section>
-
 <section id="skills" class="reveal"><div class="kicker">Toolbox</div><h2>Skills</h2>
 <div class="filters"><button class="on" data-f="all">All</button><button data-f="manual">Manual</button><button data-f="auto">Automation</button><button data-f="ai">AI</button><button data-f="platform">Platforms</button></div>
 <div class="chips" id="skillBox"></div></section>
-
-<section class="reveal"><div class="kicker">Real work</div><h2>Projects &amp; Playwright framework</h2><div class="grid">
-<div class="card"><div class="icon">🛍️</div><h3>E-commerce Projects</h3><p class="muted">20+ projects, 18+ countries: Love Bonito, Nespresso India / Kanmo Group, JPW, Ooka, Tiger One, GMart, South Smoke, Seedsman, Marina Home. Multi-store, multi-currency, multi-language, country-wise payments, tax and shipping.</p></div>
-<div class="card"><div class="icon">🎭</div><h3>Playwright Project Structure</h3><p class="muted"><b>tests/</b> sanity, regression, checkout, payment, POS flows<br><b>pages/</b> Login, Home, PLP, PDP, Cart, Checkout, My Account (Page Object Model)<br><b>fixtures/</b> login, test data, store/country setup<br><b>utils/</b> helpers, API calls, order creation, assertions<br><b>reports/</b> HTML / Allure, screenshots, Trace Viewer</p></div>
-<div class="card"><div class="icon">⚙️</div><h3>How I Build &amp; Run</h3><p class="muted">Stable locators getByRole / getByText / getByPlaceholder, auto-wait, web-first assertions, data-driven tests, retries and parallel runs. Suites across <b>10 countries</b>, <b>40–50 orders per run</b>: gift cards, store credit, loyalty, Klarna, PayPal, Google/Apple Pay, Alipay, GCash, GrabPay. CI/CD quality gates in Jenkins / GitHub Actions / GitLab CI.</p></div>
-<div class="card"><div class="icon">🔌</div><h3>API &amp; Backend QA</h3><p class="muted">Postman collections and REST Assured: GET/POST/PUT/PATCH/DELETE, status codes, response-body and schema validation, Bearer token, negative cases, Magento backend order / catalog / price-rule verification.</p></div>
-<div class="card"><div class="icon">🏪</div><h3>POS &amp; ERP End-to-End</h3><p class="muted">Store login, customer search, loyalty, discount, gift card, payment, receipt barcode, inventory sync. ERP: Braze, SMTP email, AWS S3 CSV product/price/inventory imports, catalog price rules, bulk coupons and gift cards, return/refund/exchange.</p></div>
-<div class="card"><div class="icon">🤖</div><h3>AI Quality Work</h3><p class="muted">AI chatbot and LLM testing: correctness, grounding, safety, consistency, edge cases. Golden datasets, rubrics, hallucination checks and zero-critical release gate. AI-assisted test-case, test-data and Playwright code generation with manual review.</p></div>
+<section class="reveal"><div class="kicker">Testing types</div><h2>Types of Testing I Perform</h2><div class="grid">
+<div class="card" style="border-top:5px solid #38bdf8"><h3>Functional</h3><p class="muted">Functional, Integration, System, End-to-End, Smoke, Sanity, Regression, Retesting, UAT, Acceptance</p></div>
+<div class="card" style="border-top:5px solid #f472b6"><h3>Non-Functional</h3><p class="muted">Performance, Load, Stress, Security, Accessibility, Usability, Compatibility, Responsive</p></div>
+<div class="card" style="border-top:5px solid #fbbf24"><h3>E-commerce</h3><p class="muted">Payment, Checkout, POS, ERP Integration, SEO, Localization, Globalization, Multi-country, Multi-currency</p></div>
+<div class="card" style="border-top:5px solid #34d399"><h3>Process</h3><p class="muted">Alpha, Beta, Exploratory, Ad-hoc, Risk-based Testing</p></div>
+<div class="card" style="border-top:5px solid #a78bfa"><h3>Automation / API / AI</h3><p class="muted">API, Automation, AI/LLM, Chatbot, Prompt, Visual Testing</p></div>
 </div></section>
-<section id="experience" class="reveal"><div class="kicker">Career</div><h2>Experience</h2><div class="timeline">
-<h3>Senior Quality Analyst — Codilar Technologies, Bengaluru</h3>
-<p class="muted"><b>February 2022 – Present</b></p>
-<p class="muted">Led QA for multi-country e-commerce stores including Love Bonito and Nespresso India/Kanmo Group, covering checkout and country-wise payments, POS/offline retail, ERP integrations and Magento backend. Playwright suites across 10 countries placing 40–50 orders per run. Cut regression effort <b>40%</b>, improved execution efficiency <b>50%</b>, stable go-lives with <b>zero critical production defects</b>.</p>
-</div></section>
-
-<section class="reveal"><div class="kicker">Global</div><h2>Markets &amp; approach</h2><div class="grid">
-<div class="card"><div class="icon">🌏</div><h3>18+ countries</h3><p class="muted">Singapore, Malaysia, Hong Kong, Indonesia, USA and EU stores — localisation, languages, currencies, tax, shipping and payment variations.</p></div>
-<div class="card"><div class="icon">🎯</div><h3>Risk-first testing</h3><p class="muted">Checkout, payment, coupon, inventory and order flows first. Smoke, sanity, regression, UAT and go-live checks with clear Jira defect reporting.</p></div>
-<div class="card"><div class="icon">🚀</div><h3>Release confidence</h3><p class="muted">Test strategy, RTM coverage, entry/exit criteria, production verification and client-ready quality reporting before every release.</p></div>
-</div></section>
-
-<section class="reveal"><div class="kicker">Recognition</div><h2>Awards &amp; education</h2><div class="grid">
-<div class="card"><div class="icon">🏆</div><h3>Best Performance</h3><p class="muted">Best Performance recognition in the company QA team for multi-country e-commerce QA ownership.</p></div>
-<div class="card"><div class="icon">💬</div><h3>Client Appreciation</h3><p class="muted">Appreciation from clients for quality, ownership and go-live support across APAC, US and EU stores.</p></div>
-<div class="card"><div class="icon">🎓</div><h3>Bachelor of Science</h3><p class="muted">CSJM University, 2015–2019.</p></div>
-</div></section>
-
 <section class="reveal"><div class="kicker">Documents</div><h2>Manual Testing</h2><div class="grid">
 <div class="card"><h3>📋 Test Plans &amp; Scenarios</h3><p class="muted">Test plan, test scenarios, detailed test cases, smoke &amp; sanity checklists, UAT scenarios.</p></div>
 <div class="card"><h3>🔁 Regression &amp; Execution</h3><p class="muted">Regression checklists, test execution reports, RTM, QA sign-off report, release readiness summary.</p></div>
 <div class="card"><h3>🐞 Bug Reports</h3><p class="muted">Sample defect reports with steps, expected vs actual, severity/priority, screenshots/video, environment and retest status.</p></div>
 <div class="card"><h3>🔌 API Documentation</h3><p class="muted">Postman collections, status-code checks, response-body/schema validation, auth and negative API scenarios.</p></div>
 </div></section>
-
-<section class="reveal"><div class="kicker">E-commerce project</div><h2>E-commerce QA Project — Love Bonito Style Journey</h2>
-<div class="card"><p class="muted"><b>Scope:</b> Login &amp; registration, homepage, PLP/PDP, search &amp; filters, cart, wishlist, checkout, payment, order management, responsive testing, SEO validation.</p>
-<p class="muted"><b>Deliverables:</b> Test plan · 100+ test cases · Regression checklist · 15+ defect reports · RTM · Test execution report · Final QA summary.</p>
-</div></section>
-
 <section class="reveal"><div class="kicker">Automation</div><h2>Automation Testing</h2><div class="grid">
 <div class="card"><h3>🎭 Playwright Framework</h3><p class="muted">JavaScript/TypeScript, Page Object Model, fixtures &amp; hooks, data-driven testing, environment config, cross-browser, screenshot/video, HTML reports, parallel execution, GitHub Actions.</p></div>
 <div class="card"><h3>☕ Selenium Framework</h3><p class="muted">Java, TestNG, Maven, OOP, Page Object Model, Excel/JSON data, explicit/fluent waits, listeners, retry logic, Extent Reports.</p></div>
 <div class="card"><h3>🔌 API Automation</h3><p class="muted">Playwright API, Postman, REST Assured: GET/POST/PUT/PATCH/DELETE, authentication, schema &amp; status validation, API chaining, negative scenarios, API+UI integration.</p></div>
 <div class="card"><h3>🔁 CI/CD Pipeline</h3><p class="muted">GitHub Actions / Jenkins, scheduled regression, environment-based execution, reports, failure notifications, build validation.</p></div>
 </div></section>
-
-<section class="reveal"><div class="kicker">Domain</div><h2>E-commerce Testing</h2><div class="grid">
-<div class="card"><h3>Magento &amp; Shopify</h3><p class="muted">Catalog, price rules, promotions, checkout, orders, backend/admin verification.</p></div>
-<div class="card"><h3>POS Integration</h3><p class="muted">Offline store journey, loyalty, gift cards, store credit, returns/refunds/exchanges, void orders, inventory sync.</p></div>
-<div class="card"><h3>Payments &amp; Multi-country</h3><p class="muted">Country-wise payment methods, currencies, languages, tax, shipping, localisation, end-to-end customer journeys.</p></div>
+<section class="reveal"><div class="kicker">Automation</div><h2>Java &amp; Selenium Experience</h2><div class="grid">
+<div class="card" style="border:2px solid #ed8b00"><h3>☕ Java</h3><p class="muted">OOP — class, object, inheritance, polymorphism, encapsulation, abstraction. Collections, exception handling, file handling, Maven.</p></div>
+<div class="card" style="border:2px solid #43b02a"><h3>🧪 Selenium WebDriver</h3><p class="muted">Locators, waits, dropdown, alert, iframe, window handling, Actions, JavaScriptExecutor, screenshots.</p></div>
+<div class="card" style="border:2px solid #3498db"><h3>🏗️ Framework Structure</h3><p class="muted" style="font-family:monospace">src/test/java — pages / tests / utils<br>BaseTest · Page Object Model<br>TestNG · Excel/JSON data · Listeners<br>Retry · Extent Reports · Maven</p></div>
 </div></section>
-
 <section class="reveal"><div class="kicker">AI QA</div><h2>AI Testing Projects</h2><div class="grid">
 <div class="card"><h3>🤖 Requirement → Test Cases</h3><p class="muted">AI converts requirements into scenarios and detailed test cases with positive, negative and edge coverage, manually reviewed.</p></div>
 <div class="card"><h3>🩹 Self-Healing Locators</h3><p class="muted">Detect broken Playwright locators, suggest stable alternatives, validate element identity before accepting change.</p></div>
@@ -138,16 +101,11 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 <div class="card"><h3>🔌 AI API Testing</h3><p class="muted">Generate API scenarios from endpoint specs, then execute with Playwright/Postman and validate responses.</p></div>
 <div class="card"><h3>🚀 AI Release Assistant</h3><p class="muted">Regression summary, high-risk modules, failed-test analysis, defect summary and draft QA sign-off — AI supports, human decides.</p></div>
 </div></section>
-
-<section class="reveal"><div class="kicker">Skills by category</div><h2>Professional Skills</h2><div class="grid">
-<div class="card"><h3>Manual</h3><p class="muted">Functional, Regression, Smoke, Sanity, Integration, UAT, Exploratory</p></div>
-<div class="card"><h3>Automation</h3><p class="muted">Playwright, Selenium WebDriver, Java, JavaScript, TypeScript</p></div>
-<div class="card"><h3>API &amp; Database</h3><p class="muted">Postman, REST Assured, SQL, Postgres</p></div>
-<div class="card"><h3>E-commerce</h3><p class="muted">Magento, Shopify, POS, ERP, Payments</p></div>
-<div class="card"><h3>Performance</h3><p class="muted">JMeter, BlazeMeter, Lighthouse (exposure)</p></div>
-<div class="card"><h3>Tools &amp; CI/CD</h3><p class="muted">Jira, TestRail, Zephyr, Jenkins, GitHub Actions, Git, AWS S3, BrowserStack</p></div>
+<section class="reveal"><div class="kicker">AI work</div><h2>AI Chatbot &amp; Agent Testing</h2><div class="grid">
+<div class="card" style="border:2px solid #7c5cff"><h3>💬 AI Chatbot Testing</h3><p class="muted">Completed AI chatbot testing: correctness, grounding, safety, consistency, edge cases, hallucination checks, prompt variations, negative and unsafe prompts.</p></div>
+<div class="card" style="border:2px solid #0052cc"><h3>🎫 Jira / Confluence Ticket Agent</h3><p class="muted">Tested ticket agent created for Jira and Confluence board: ticket creation, summary, priority, assignment, duplicate check, status flow and knowledge search.</p></div>
+<div class="card" style="border:2px solid #10a37f"><h3>🤖 OpenAI &amp; QA AI Plugin</h3><p class="muted">QA tool and QA AI plugin testing with OpenAI: test-case generation, defect analysis, requirement analysis, Playwright code assistance, result summarisation with manual review.</p></div>
 </div></section>
-
 <section class="reveal"><div class="kicker">Projects</div><h2>Love Bonito — E-commerce Platform</h2>
 <div class="card" style="border:2px solid #ff7ab6">
 <p><a class="btn" href="https://www.lovebonito.com" target="_blank">🌐 www.lovebonito.com</a></p>
@@ -157,7 +115,36 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 <p>New Arrivals · Dresses · Tops · Bottoms · Sale</p>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px"><div style="background:#f7c8d8;border-radius:12px;padding:28px 6px">👗<br>Dresses</div><div style="background:#f9d976;border-radius:12px;padding:28px 6px">👚<br>Tops</div><div style="background:#b8e6d5;border-radius:12px;padding:28px 6px">🛍️<br>Sale</div></div>
 <p style="font-weight:700">Customer Journey: Login → Sign In → Social Login → PLP → SLP → PDP → Mini Cart → Cart → Checkout → Order Confirmation</p></div></div></section>
-
+<section class="reveal"><div class="kicker">Projects</div><h2>Nespresso Indonesia — Headless E-commerce</h2>
+<div class="card" style="border:2px solid #c9a227"><p><a class="btn" href="https://www.nespresso.co.id/id/en/coffee-capsules/original/crystal-spark-espresso" target="_blank">☕ Nespresso Crystal Spark Espresso</a></p>
+<p class="muted"><b>Backend:</b> Magento — catalog management, store configuration, CMS, Page Builder<br><b>Frontend:</b> Next.js, headless API integration<br><b>SEO:</b> metadata, canonical, sitemap, URL structure<br><b>Performance:</b> Lighthouse web &amp; mobile<br><b>Languages:</b> English &amp; Bahasa Indonesia<br><b>Testing:</b> PLP/PDP, cart, checkout, payment, order, multi-store</p></div></section>
+<section class="reveal"><div class="kicker">Platforms</div><h2>AEM, Shopify &amp; Akinon Testing</h2><div class="grid">
+<div class="card" style="border-top:5px solid #eb1000"><h3>🅰️ AEM Testing</h3><p class="muted">UKHA.com, South Smoke, HookahCigar.com<br>Author/publish, components, templates, content fragments, DAM, page properties, SEO metadata, responsive, publishing workflow.</p></div>
+<div class="card" style="border-top:5px solid #96bf48"><h3>🛍️ Shopify Testing</h3><p class="muted"><b>Admin:</b> products, collections, inventory, discounts, orders, customers, settings<br><b>Storefront:</b> theme, PLP/PDP, cart, checkout, payment, apps, multi-currency/language, SEO.</p></div>
+<div class="card" style="border-top:5px solid #00b4d8"><h3>🏬 Akinon Testing</h3><p class="muted">Akinon commerce platform, storefront &amp; admin, catalog, orders, promotions, POS/ERP integration, multi-store testing.</p></div>
+</div></section>
+<section class="reveal"><div class="kicker">Domain</div><h2>E-commerce Testing</h2><div class="grid">
+<div class="card"><h3>Magento &amp; Shopify</h3><p class="muted">Catalog, price rules, promotions, checkout, orders, backend/admin verification.</p></div>
+<div class="card"><h3>POS Integration</h3><p class="muted">Offline store journey, loyalty, gift cards, store credit, returns/refunds/exchanges, void orders, inventory sync.</p></div>
+<div class="card"><h3>Payments &amp; Multi-country</h3><p class="muted">Country-wise payment methods, currencies, languages, tax, shipping, localisation, end-to-end customer journeys.</p></div>
+</div></section>
+<section class="reveal"><div class="kicker">Magento</div><h2>Magento Backend / Admin Testing</h2><div class="grid">
+<div class="card" style="border-top:5px solid #f26322"><h3>🧾 Sales</h3><p class="muted">Orders, invoice, shipment, return, refund — online, offline and store-credit refund.</p></div>
+<div class="card" style="border-top:5px solid #e84393"><h3>🎟️ Gift Cards &amp; Coupons</h3><p class="muted">Full/partial gift card, specific and auto-generated coupons, web/app coupons, partial and no-coupon scenarios.</p></div>
+<div class="card" style="border-top:5px solid #00b894"><h3>📦 Catalog &amp; Inventory</h3><p class="muted">Product creation/update, price and special-price update, inventory and backend stock management.</p></div>
+<div class="card" style="border-top:5px solid #6c5ce7"><h3>⚙️ System &amp; Store</h3><p class="muted">Index management, cache management, store configuration, store management, new module testing.</p></div>
+<div class="card" style="border-top:5px solid #0984e3"><h3>💳 Payment, Tax &amp; Shipping</h3><p class="muted">Payment management, tax and tax codes, shipping methods and configuration.</p></div>
+<div class="card" style="border-top:5px solid #d63031"><h3>🏷️ Price Rules &amp; Marketing</h3><p class="muted">Catalog price rules, cart price rules, marketing modules, promotions validation.</p></div>
+</div></section>
+<section class="reveal"><div class="kicker">Roles &amp; responsibilities</div><h2>SQL &amp; Data Testing</h2>
+<div class="card" style="border:2px solid #336791"><p class="muted">Validate order, customer, product, price, inventory and payment data in database. Write SQL queries with SELECT, JOIN, GROUP BY, WHERE, ORDER BY. Verify frontend order vs backend vs database, refund/return status, coupon/gift-card balance, stock update after order/cancel/return, duplicate records, data migration and CSV import validation.</p>
+<p class="muted" style="font-family:monospace">SELECT order_id, status, grand_total<br>FROM sales_order WHERE customer_email = ?;<br>✓ UI amount = API amount = DB amount</p></div></section>
+<section class="reveal"><div class="kicker">Daily work</div><h2>Daily QA, Agile &amp; ERP</h2><div class="grid">
+<div class="card" style="border-top:5px solid #38bdf8"><h3>🔄 Agile Process</h3><p class="muted">Daily QA activities, sprint planning, Agile/Scrum, SDLC, STLC, bug reporting, defect triage, QA planning and summary reports.</p></div>
+<div class="card" style="border-top:5px solid #a78bfa"><h3>💬 Communication</h3><p class="muted">Slack, Microsoft Teams, chat, client calls, omnichannel testing across web, mobile app and POS.</p></div>
+<div class="card" style="border-top:5px solid #34d399"><h3>🏭 ERP Systems</h3><p class="muted">Braze, MRCS, OMS — customer/order flows, inventory, backend stock, low-stock email, SMTP, configuration emails, store credit.</p></div>
+<div class="card" style="border-top:5px solid #f97316"><h3>📈 Grafana Logs</h3><p class="muted">Application/API/error log checking, payment and order failure logs, time/service/status search, frontend → API → backend correlation, log evidence in bug reports.</p></div>
+</div></section>
 <section class="reveal"><div class="kicker">Reports &amp; evidence</div><h2>Test Reports &amp; Documentation</h2><div class="grid">
 <div class="card" style="border-top:5px solid #2ecc71"><h3>🎭 Playwright HTML Report</h3><p class="muted" style="font-family:monospace">✓ checkout.spec.ts — passed<br>✓ payment.spec.ts — passed<br>✓ gift-card.spec.ts — passed<br><b>48 passed · 0 failed · 2m 14s</b><br>Trace · Screenshot · Video attached</p></div>
 <div class="card" style="border-top:5px solid #3498db"><h3>📋 Test Strategy</h3><p class="muted">Scope, entry/exit criteria, smoke, sanity, regression, UAT, go-live checklist, risk-based priority: checkout, payment, coupon, order, return.</p></div>
@@ -166,61 +153,26 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 <div class="card" style="border-top:5px solid #e74c3c"><h3>⚡ JMeter Report</h3><p class="muted" style="font-family:monospace">Users: 100 · Ramp-up: 60s<br>Avg response: 820ms<br>Error rate: 0.2%<br>Throughput: 45 req/sec</p></div>
 <div class="card" style="border-top:5px solid #1abc9c"><h3>✅ QA Sign-off</h3><p class="muted">Executed, passed, failed, blocked, open defects, high-risk areas and release recommendation summary.</p></div>
 </div></section>
-
-<section class="reveal"><div class="kicker">Automation project</div><h2>Playwright Automation Framework</h2>
-<div class="card" style="border:2px solid #45d483"><p class="muted">Reusable POM-based framework. Automated critical e-commerce workflows, API testing and reusable utilities, reporting, screenshots, failure debugging with Trace Viewer, CI/CD execution in GitHub Actions / Jenkins.</p></div></section>
-<section class="reveal"><div class="kicker">Projects</div><h2>Nespresso Indonesia — Headless E-commerce</h2>
-<div class="card" style="border:2px solid #c9a227"><p><a class="btn" href="https://www.nespresso.co.id/id/en/coffee-capsules/original/crystal-spark-espresso" target="_blank">☕ Nespresso Crystal Spark Espresso</a></p>
-<p class="muted"><b>Backend:</b> Magento — catalog management, store configuration, CMS, Page Builder<br><b>Frontend:</b> Next.js, headless API integration<br><b>SEO:</b> metadata, canonical, sitemap, URL structure<br><b>Performance:</b> Lighthouse web &amp; mobile<br><b>Languages:</b> English &amp; Bahasa Indonesia<br><b>Testing:</b> PLP/PDP, cart, checkout, payment, order, multi-store</p></div></section>
-
-<section class="reveal"><div class="kicker">Platforms</div><h2>AEM, Shopify &amp; Akinon Testing</h2><div class="grid">
-<div class="card" style="border-top:5px solid #eb1000"><h3>🅰️ AEM Testing</h3><p class="muted">UKHA.com, South Smoke, HookahCigar.com<br>Author/publish, components, templates, content fragments, DAM, page properties, SEO metadata, responsive, publishing workflow.</p></div>
-<div class="card" style="border-top:5px solid #96bf48"><h3>🛍️ Shopify Testing</h3><p class="muted"><b>Admin:</b> products, collections, inventory, discounts, orders, customers, settings<br><b>Storefront:</b> theme, PLP/PDP, cart, checkout, payment, apps, multi-currency/language, SEO.</p></div>
-<div class="card" style="border-top:5px solid #00b4d8"><h3>🏬 Akinon Testing</h3><p class="muted">Akinon commerce platform, storefront &amp; admin, catalog, orders, promotions, POS/ERP integration, multi-store testing.</p></div>
-</div></section>
-
-<section class="reveal"><div class="kicker">Roles &amp; responsibilities</div><h2>SQL &amp; Data Testing</h2>
-<div class="card" style="border:2px solid #336791"><p class="muted">Validate order, customer, product, price, inventory and payment data in database. Write SQL queries with SELECT, JOIN, GROUP BY, WHERE, ORDER BY. Verify frontend order vs backend vs database, refund/return status, coupon/gift-card balance, stock update after order/cancel/return, duplicate records, data migration and CSV import validation.</p>
-<p class="muted" style="font-family:monospace">SELECT order_id, status, grand_total<br>FROM sales_order WHERE customer_email = ?;<br>✓ UI amount = API amount = DB amount</p></div></section>
-
 <section class="reveal"><div class="kicker">Reports</div><h2>Automation Reports</h2><div class="grid">
 <div class="card" style="border:2px solid #2ecc71"><h3>🎭 Playwright HTML Report</h3><p class="muted" style="font-family:monospace">✓ 48 passed · ✗ 0 failed · ⏭ 2 skipped<br>Duration 2m 14s · Chromium / Firefox / WebKit<br>Trace Viewer · Screenshot · Video</p></div>
 <div class="card" style="border:2px solid #ff6b9d"><h3>📊 Allure Report</h3><p class="muted" style="font-family:monospace">Pass rate 96% · Severity: Blocker/Critical<br>Suites · Graphs · Timeline · Attachments<br>History trend &amp; flaky test view</p></div>
 <div class="card" style="border:2px solid #43b02a"><h3>☕ Selenium Extent Report</h3><p class="muted" style="font-family:monospace">TestNG suite · Java · Maven<br>✓ Passed 120 · ✗ Failed 3 · ⊘ Skipped 2<br>Screenshots on failure · Logs · Dashboard</p></div>
 <div class="card" style="border:2px solid #f39c12"><h3>🧪 TestNG Report</h3><p class="muted" style="font-family:monospace">Groups: Smoke / Regression / Sanity<br>Parallel execution · Retry analyser<br>emailable-report.html · testng-results.xml</p></div>
 </div></section>
-<section class="reveal"><div class="kicker">AI work</div><h2>AI Chatbot &amp; Agent Testing</h2><div class="grid">
-<div class="card" style="border:2px solid #7c5cff"><h3>💬 AI Chatbot Testing</h3><p class="muted">Completed AI chatbot testing: correctness, grounding, safety, consistency, edge cases, hallucination checks, prompt variations, negative and unsafe prompts.</p></div>
-<div class="card" style="border:2px solid #0052cc"><h3>🎫 Jira / Confluence Ticket Agent</h3><p class="muted">Tested ticket agent created for Jira and Confluence board: ticket creation, summary, priority, assignment, duplicate check, status flow and knowledge search.</p></div>
-<div class="card" style="border:2px solid #10a37f"><h3>🤖 OpenAI &amp; QA AI Plugin</h3><p class="muted">QA tool and QA AI plugin testing with OpenAI: test-case generation, defect analysis, requirement analysis, Playwright code assistance, result summarisation with manual review.</p></div>
+<section id="experience" class="reveal"><div class="kicker">Career</div><h2>Experience</h2><div class="timeline">
+<h3>Senior Quality Analyst — Codilar Technologies, Bengaluru</h3>
+<p class="muted"><b>February 2022 – Present</b></p>
+<p class="muted">Led QA for multi-country e-commerce stores including Love Bonito and Nespresso India/Kanmo Group, covering checkout and country-wise payments, POS/offline retail, ERP integrations and Magento backend. Playwright suites across 10 countries placing 40–50 orders per run. Cut regression effort <b>40%</b>, improved execution efficiency <b>50%</b>, stable go-lives with <b>zero critical production defects</b>.</p>
 </div></section>
-<section class="reveal"><div class="kicker">Testing types</div><h2>Types of Testing I Perform</h2><div class="grid">
-<div class="card" style="border-top:5px solid #38bdf8"><h3>Functional</h3><p class="muted">Functional, Integration, System, End-to-End, Smoke, Sanity, Regression, Retesting, UAT, Acceptance</p></div>
-<div class="card" style="border-top:5px solid #f472b6"><h3>Non-Functional</h3><p class="muted">Performance, Load, Stress, Security, Accessibility, Usability, Compatibility, Responsive</p></div>
-<div class="card" style="border-top:5px solid #fbbf24"><h3>E-commerce</h3><p class="muted">Payment, Checkout, POS, ERP Integration, SEO, Localization, Globalization, Multi-country, Multi-currency</p></div>
-<div class="card" style="border-top:5px solid #34d399"><h3>Process</h3><p class="muted">Alpha, Beta, Exploratory, Ad-hoc, Risk-based Testing</p></div>
-<div class="card" style="border-top:5px solid #a78bfa"><h3>Automation / API / AI</h3><p class="muted">API, Automation, AI/LLM, Chatbot, Prompt, Visual Testing</p></div>
+<section class="reveal"><div class="kicker">Global</div><h2>Markets &amp; approach</h2><div class="grid">
+<div class="card"><div class="icon">🌏</div><h3>18+ countries</h3><p class="muted">Singapore, Malaysia, Hong Kong, Indonesia, USA and EU stores — localisation, languages, currencies, tax, shipping and payment variations.</p></div>
+<div class="card"><div class="icon">🎯</div><h3>Risk-first testing</h3><p class="muted">Checkout, payment, coupon, inventory and order flows first. Smoke, sanity, regression, UAT and go-live checks with clear Jira defect reporting.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>Release confidence</h3><p class="muted">Test strategy, RTM coverage, entry/exit criteria, production verification and client-ready quality reporting before every release.</p></div>
 </div></section>
-<section class="reveal"><div class="kicker">Daily work</div><h2>Daily QA, Agile &amp; ERP</h2><div class="grid">
-<div class="card" style="border-top:5px solid #38bdf8"><h3>🔄 Agile Process</h3><p class="muted">Daily QA activities, sprint planning, Agile/Scrum, SDLC, STLC, bug reporting, defect triage, QA planning and summary reports.</p></div>
-<div class="card" style="border-top:5px solid #a78bfa"><h3>💬 Communication</h3><p class="muted">Slack, Microsoft Teams, chat, client calls, omnichannel testing across web, mobile app and POS.</p></div>
-<div class="card" style="border-top:5px solid #34d399"><h3>🏭 ERP Systems</h3><p class="muted">Braze, MRCS, OMS — customer/order flows, inventory, backend stock, low-stock email, SMTP, configuration emails, store credit.</p></div>
-<div class="card" style="border-top:5px solid #f97316"><h3>📈 Grafana Logs</h3><p class="muted">Application/API/error log checking, payment and order failure logs, time/service/status search, frontend → API → backend correlation, log evidence in bug reports.</p></div>
-</div></section>
-
-<section class="reveal"><div class="kicker">Automation</div><h2>Java &amp; Selenium Experience</h2><div class="grid">
-<div class="card" style="border:2px solid #ed8b00"><h3>☕ Java</h3><p class="muted">OOP — class, object, inheritance, polymorphism, encapsulation, abstraction. Collections, exception handling, file handling, Maven.</p></div>
-<div class="card" style="border:2px solid #43b02a"><h3>🧪 Selenium WebDriver</h3><p class="muted">Locators, waits, dropdown, alert, iframe, window handling, Actions, JavaScriptExecutor, screenshots.</p></div>
-<div class="card" style="border:2px solid #3498db"><h3>🏗️ Framework Structure</h3><p class="muted" style="font-family:monospace">src/test/java — pages / tests / utils<br>BaseTest · Page Object Model<br>TestNG · Excel/JSON data · Listeners<br>Retry · Extent Reports · Maven</p></div>
-</div></section>
-
-<section class="reveal"><div class="kicker">Magento</div><h2>Magento Backend / Admin Testing</h2><div class="grid">
-<div class="card" style="border-top:5px solid #f26322"><h3>🧾 Sales</h3><p class="muted">Orders, invoice, shipment, return, refund — online, offline and store-credit refund.</p></div>
-<div class="card" style="border-top:5px solid #e84393"><h3>🎟️ Gift Cards &amp; Coupons</h3><p class="muted">Full/partial gift card, specific and auto-generated coupons, web/app coupons, partial and no-coupon scenarios.</p></div>
-<div class="card" style="border-top:5px solid #00b894"><h3>📦 Catalog &amp; Inventory</h3><p class="muted">Product creation/update, price and special-price update, inventory and backend stock management.</p></div>
-<div class="card" style="border-top:5px solid #6c5ce7"><h3>⚙️ System &amp; Store</h3><p class="muted">Index management, cache management, store configuration, store management, new module testing.</p></div>
-<div class="card" style="border-top:5px solid #0984e3"><h3>💳 Payment, Tax &amp; Shipping</h3><p class="muted">Payment management, tax and tax codes, shipping methods and configuration.</p></div>
-<div class="card" style="border-top:5px solid #d63031"><h3>🏷️ Price Rules &amp; Marketing</h3><p class="muted">Catalog price rules, cart price rules, marketing modules, promotions validation.</p></div>
+<section class="reveal"><div class="kicker">Recognition</div><h2>Awards &amp; education</h2><div class="grid">
+<div class="card"><div class="icon">🏆</div><h3>Best Performance</h3><p class="muted">Best Performance recognition in the company QA team for multi-country e-commerce QA ownership.</p></div>
+<div class="card"><div class="icon">💬</div><h3>Client Appreciation</h3><p class="muted">Appreciation from clients for quality, ownership and go-live support across APAC, US and EU stores.</p></div>
+<div class="card"><div class="icon">🎓</div><h3>Bachelor of Science</h3><p class="muted">CSJM University, 2015–2019.</p></div>
 </div></section>
 <section id="contact" class="reveal"><div class="card" style="text-align:center;padding:42px 24px">
 <h2>Let’s build quality together</h2>
