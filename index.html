@@ -20,7 +20,7 @@ h1{font-size:clamp(46px,7vw,78px);line-height:1.02;margin:18px 0 12px}
 .btn{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:800;margin:20px 10px 0 0;transition:.25s}
 .btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(90deg,#0284c7,#7c3aed);color:#fff;box-shadow:0 12px 32px #2563eb66}
 .alt{border:1px solid #7dd3fc;color:#bae6fd;background:#ffffff0d}
-.photo{position:relative}.photo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:32px;border:3px solid #ffffff33;box-shadow:0 30px 70px #0009;animation:float 7s ease-in-out infinite}
+.photo{position:relative}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:32px;border:3px solid #ffffff33;box-shadow:0 30px 70px #0009;animation:float 7s ease-in-out infinite}
 .badge{position:absolute;left:-18px;bottom:24px;background:#111c33ee;border:1px solid #38bdf866;padding:13px 16px;border-radius:16px;font-weight:800}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0 10px}
 .card{background:linear-gradient(160deg,#ffffff14,#ffffff07);border:1px solid #ffffff22;border-radius:22px;padding:24px;backdrop-filter:blur(10px);transition:.3s}
@@ -44,8 +44,10 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 <a href="#work">What I Test</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
 <main class="wrap">
 <header class="hero"><div>
-<span class="eyebrow">Senior Quality Analyst · Bengaluru, India</span>
-<h1>Quality that protects <span class="grad">every customer journey.</span></h1>
+<span class="eyebrow">Senior Quality Analyst · Codilar Technologies · Bengaluru</span>
+<h1>Susovan <span class="grad">Mandal</span></h1>
+<p class="sub" style="font-size:24px;font-weight:800;color:#fff;margin:0">Senior Quality Analyst</p>
+<p class="muted" style="font-size:18px;margin:6px 0">Codilar Technologies Pvt. Ltd. · Bengaluru, India<br>Working since <b>February 2022 – Present</b> · 4.8 years QA experience</p>
 <p class="sub">I am <b>Susovan Mandal</b>, an e-commerce QA specialist testing web, mobile, POS and ERP journeys across <b>20+ projects</b> and <b>18+ countries</b> — manual testing, AI testing and Playwright / Selenium automation.</p>
 <a class="btn primary" href="https://www.linkedin.com/in/susovan-mandal-18a458233">Connect on LinkedIn →</a>
 <a class="btn alt" href="mailto:mandalsusovan402@gmail.com">Email Me</a>
@@ -76,6 +78,14 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 <div class="filters"><button class="on" data-f="all">All</button><button data-f="manual">Manual</button><button data-f="auto">Automation</button><button data-f="ai">AI</button><button data-f="platform">Platforms</button></div>
 <div class="chips" id="skillBox"></div></section>
 
+<section class="reveal"><div class="kicker">Real work</div><h2>Projects &amp; Playwright framework</h2><div class="grid">
+<div class="card"><div class="icon">🛍️</div><h3>E-commerce Projects</h3><p class="muted">20+ projects, 18+ countries: Love Bonito, Nespresso India / Kanmo Group, JPW, Ooka, Tiger One, GMart, South Smoke, Seedsman, Marina Home. Multi-store, multi-currency, multi-language, country-wise payments, tax and shipping.</p></div>
+<div class="card"><div class="icon">🎭</div><h3>Playwright Project Structure</h3><p class="muted"><b>tests/</b> sanity, regression, checkout, payment, POS flows<br><b>pages/</b> Login, Home, PLP, PDP, Cart, Checkout, My Account (Page Object Model)<br><b>fixtures/</b> login, test data, store/country setup<br><b>utils/</b> helpers, API calls, order creation, assertions<br><b>reports/</b> HTML / Allure, screenshots, Trace Viewer</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>How I Build &amp; Run</h3><p class="muted">Stable locators getByRole / getByText / getByPlaceholder, auto-wait, web-first assertions, data-driven tests, retries and parallel runs. Suites across <b>10 countries</b>, <b>40–50 orders per run</b>: gift cards, store credit, loyalty, Klarna, PayPal, Google/Apple Pay, Alipay, GCash, GrabPay. CI/CD quality gates in Jenkins / GitHub Actions / GitLab CI.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>API &amp; Backend QA</h3><p class="muted">Postman collections and REST Assured: GET/POST/PUT/PATCH/DELETE, status codes, response-body and schema validation, Bearer token, negative cases, Magento backend order / catalog / price-rule verification.</p></div>
+<div class="card"><div class="icon">🏪</div><h3>POS &amp; ERP End-to-End</h3><p class="muted">Store login, customer search, loyalty, discount, gift card, payment, receipt barcode, inventory sync. ERP: Braze, SMTP email, AWS S3 CSV product/price/inventory imports, catalog price rules, bulk coupons and gift cards, return/refund/exchange.</p></div>
+<div class="card"><div class="icon">🤖</div><h3>AI Quality Work</h3><p class="muted">AI chatbot and LLM testing: correctness, grounding, safety, consistency, edge cases. Golden datasets, rubrics, hallucination checks and zero-critical release gate. AI-assisted test-case, test-data and Playwright code generation with manual review.</p></div>
+</div></section>
 <section id="experience" class="reveal"><div class="kicker">Career</div><h2>Experience</h2><div class="timeline">
 <h3>Senior Quality Analyst — Codilar Technologies, Bengaluru</h3>
 <p class="muted"><b>February 2022 – Present</b></p>
@@ -102,7 +112,8 @@ footer{border-top:1px solid #ffffff22;padding:28px 0;color:#aebadd}
 </div></section>
 <footer>© Susovan Mandal · Senior Quality Analyst · Bengaluru, India</footer>
 </main><script>
-const S=[["Manual Testing","manual"],["E-commerce Testing","manual"],["POS Testing","manual"],["UAT","manual"],["Test Strategy","manual"],["Regression Testing","manual"],["Playwright","auto"],["Selenium","auto"],["Java","auto"],["JavaScript","auto"],["TypeScript","auto"],["API Testing","auto"],["Postman","auto"],["REST Assured","auto"],["CI/CD","auto"],["AI Testing","ai"],["Prompt Engineering","ai"],["LLM Evaluation","ai"],["Generative AI","ai"],["Magento","platform"],["Shopify","platform"],["AEM","platform"],["ERP Integration","platform"],["SQL","platform"],["Jira","platform"],["Git","platform"]];
+const S=[["Manual Testing","manual"],["Functional Testing","manual"],["Regression Testing","manual"],["Smoke Testing","manual"],["Sanity Testing","manual"],["UAT","manual"],["Exploratory Testing","manual"],["E-commerce Testing","manual"],["POS Testing","manual"],["Test Strategy","manual"],["Test Planning","manual"],["RTM","manual"],["Defect Triage","manual"],["SEO Testing","manual"],["UI / Figma Testing","manual"],["Accessibility WCAG","manual"],["Playwright","auto"],["Selenium","auto"],["Java","auto"],["JavaScript","auto"],["TypeScript","auto"],["Page Object Model","auto"],["Fixtures","auto"],["Parallel Execution","auto"],["Trace Viewer","auto"],["HTML / Allure Reports","auto"],["API Testing","auto"],["Postman","auto"],["REST Assured","auto"],["Bearer / OAuth","auto"],["CI/CD","auto"],["Jenkins","auto"],["GitHub Actions","auto"],["GitLab CI","auto"],["AI Testing","ai"],["Prompt Engineering","ai"],["LLM Evaluation","ai"],["RAG Evaluation","ai"],["Generative AI","ai"],["Agentic AI","ai"],["Hallucination Testing","ai"],["Golden Datasets","ai"],["DeepEval","ai"],["RAGAS","ai"],["PromptFoo","ai"],["Magento","platform"],["Shopify","platform"],["AEM","platform"],["ERP Integration","platform"],["Braze","platform"],["SMTP Email","platform"],["AWS S3 CSV","platform"],["SQL","platform"],["Postgres","platform"],["Jira","platform"],["TestRail","platform"],["Zephyr","platform"],["Confluence","platform"],["Git","platform"],["Agile / Scrum","platform"],["Cucumber / Gherkin","auto"],["Python (Exposure)","auto"],["Cypress (Exposure)","auto"],["Appium (Exposure)","auto"],["Docker (Exposure)","platform"]];
+//["Manual Testing","manual"],["E-commerce Testing","manual"],["POS Testing","manual"],["UAT","manual"],["Test Strategy","manual"],["Regression Testing","manual"],["Playwright","auto"],["Selenium","auto"],["Java","auto"],["JavaScript","auto"],["TypeScript","auto"],["API Testing","auto"],["Postman","auto"],["REST Assured","auto"],["CI/CD","auto"],["AI Testing","ai"],["Prompt Engineering","ai"],["LLM Evaluation","ai"],["Generative AI","ai"],["Magento","platform"],["Shopify","platform"],["AEM","platform"],["ERP Integration","platform"],["SQL","platform"],["Jira","platform"],["Git","platform"]];
 const box=document.getElementById('skillBox');
 function show(f){box.innerHTML=S.filter(s=>f=='all'||s[1]==f).map((s,i)=>'<span class="chip" style="animation-delay:'+(i*35)+'ms">'+s[0]+'</span>').join('')}
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');show(b.dataset.f)});show('all');
